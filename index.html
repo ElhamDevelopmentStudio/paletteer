@@ -1,0 +1,185 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Paletteer — Color Palette & Gradient Studio</title>
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ccircle cx='30' cy='50' r='22' fill='%23f472b6'/%3E%3Ccircle cx='55' cy='35' r='22' fill='%236366f1'/%3E%3Ccircle cx='70' cy='62' r='22' fill='%2310b981'/%3E%3C/svg%3E" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="app" id="app">
+      <aside class="sidebar">
+        <div class="brand">
+          <div class="brand-mark" aria-hidden="true">
+            <span></span><span></span><span></span>
+          </div>
+          <div class="brand-text">
+            <h1>Paletteer</h1>
+            <p>palette &amp; gradient studio</p>
+          </div>
+        </div>
+
+        <button class="btn btn-primary btn-block" id="newPaletteBtn">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
+          New palette
+        </button>
+
+        <div class="library">
+          <div class="library-head">
+            <h2>Library</h2>
+            <span class="count" id="libraryCount">0</span>
+          </div>
+          <div class="library-search">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+            <input type="search" id="librarySearch" placeholder="Search palettes…" autocomplete="off" />
+          </div>
+          <ul class="library-list" id="libraryList"></ul>
+          <div class="library-empty" id="libraryEmpty">
+            <p>No palettes yet.<br />Save your current palette to get started.</p>
+          </div>
+        </div>
+
+        <div class="sidebar-footer">
+          <button class="btn btn-ghost btn-sm" id="importBtn" title="Import palettes from JSON">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="17 8 12 3 7 8"/><line x1="12" y1="3" x2="12" y2="15"/></svg>
+            Import
+          </button>
+          <button class="btn btn-ghost btn-sm" id="exportAllBtn" title="Export all palettes as JSON">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+            Export all
+          </button>
+          <input type="file" id="importInput" accept="application/json" hidden />
+        </div>
+      </aside>
+
+      <main class="main">
+        <header class="topbar">
+          <div class="palette-name-wrap">
+            <input type="text" id="paletteName" class="palette-name" placeholder="Untitled palette" maxlength="60" />
+            <span class="palette-meta" id="paletteMeta">unsaved</span>
+          </div>
+          <div class="topbar-actions">
+            <button class="btn btn-ghost" id="duplicateBtn" title="Duplicate palette">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
+              Duplicate
+            </button>
+            <button class="btn btn-ghost btn-danger" id="deleteBtn" title="Delete palette">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="3 6 5 6 21 6"/><path d="M19 6l-1 14a2 2 0 0 1-2 2H8a2 2 0 0 1-2-2L5 6"/><path d="M10 11v6"/><path d="M14 11v6"/><path d="M9 6V4a2 2 0 0 1 2-2h2a2 2 0 0 1 2 2v2"/></svg>
+              Delete
+            </button>
+            <button class="btn btn-primary" id="saveBtn">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11l5 5v11a2 2 0 0 1-2 2z"/><polyline points="17 21 17 13 7 13 7 21"/><polyline points="7 3 7 8 15 8"/></svg>
+              Save
+            </button>
+          </div>
+        </header>
+
+        <section class="canvas">
+          <div class="section-head">
+            <div>
+              <h2>Colors</h2>
+              <p class="section-sub">Click a swatch to pick a color. Drag to reorder.</p>
+            </div>
+            <div class="section-actions">
+              <button class="btn btn-ghost btn-sm" id="randomizeBtn" title="Generate a harmonious random palette">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 3 21 3 21 8"/><line x1="4" y1="20" x2="21" y2="3"/><polyline points="21 16 21 21 16 21"/><line x1="15" y1="15" x2="21" y2="21"/><line x1="4" y1="4" x2="9" y2="9"/></svg>
+                Randomize
+              </button>
+              <button class="btn btn-ghost btn-sm" id="addColorBtn">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
+                Add color
+              </button>
+            </div>
+          </div>
+          <div class="swatches" id="swatches"></div>
+        </section>
+
+        <section class="canvas">
+          <div class="section-head">
+            <div>
+              <h2>Gradient</h2>
+              <p class="section-sub">Live gradient built from your palette.</p>
+            </div>
+            <div class="section-actions gradient-controls">
+              <label class="field-inline">
+                <span>Type</span>
+                <select id="gradientType">
+                  <option value="linear">Linear</option>
+                  <option value="radial">Radial</option>
+                  <option value="conic">Conic</option>
+                </select>
+              </label>
+              <label class="field-inline" id="angleField">
+                <span>Angle</span>
+                <input type="range" id="gradientAngle" min="0" max="360" value="135" />
+                <span class="num" id="angleValue">135°</span>
+              </label>
+            </div>
+          </div>
+          <div class="gradient-preview" id="gradientPreview"></div>
+          <div class="gradient-actions">
+            <button class="btn btn-ghost btn-sm copy-btn" data-copy="gradient-css">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
+              Copy CSS
+            </button>
+          </div>
+        </section>
+
+        <section class="canvas">
+          <div class="section-head">
+            <div>
+              <h2>Export</h2>
+              <p class="section-sub">Grab your palette in the format you need.</p>
+            </div>
+            <div class="tabs" role="tablist" id="exportTabs">
+              <button class="tab active" data-format="css" role="tab">CSS</button>
+              <button class="tab" data-format="scss" role="tab">SCSS</button>
+              <button class="tab" data-format="tailwind" role="tab">Tailwind</button>
+              <button class="tab" data-format="json" role="tab">JSON</button>
+              <button class="tab" data-format="svg" role="tab">SVG</button>
+            </div>
+          </div>
+          <div class="code-wrap">
+            <pre class="code" id="exportCode"></pre>
+            <button class="btn btn-primary btn-sm code-copy copy-btn" data-copy="export">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
+              Copy
+            </button>
+          </div>
+        </section>
+
+        <section class="canvas">
+          <div class="section-head">
+            <div>
+              <h2>Accessibility</h2>
+              <p class="section-sub">WCAG contrast ratios for every color paired with black and white.</p>
+            </div>
+          </div>
+          <div class="a11y-grid" id="a11yGrid"></div>
+        </section>
+
+        <footer class="foot">
+          <span>Everything is stored locally in your browser.</span>
+          <span class="kbd-hint"><kbd>⌘/Ctrl</kbd> + <kbd>S</kbd> to save · <kbd>N</kbd> for new · <kbd>R</kbd> to randomize</span>
+        </footer>
+      </main>
+    </div>
+
+    <div class="toast-stack" id="toastStack" aria-live="polite" aria-atomic="true"></div>
+
+    <div class="modal" id="confirmModal" hidden>
+      <div class="modal-backdrop" data-close></div>
+      <div class="modal-card" role="dialog" aria-modal="true" aria-labelledby="confirmTitle">
+        <h3 id="confirmTitle">Delete palette?</h3>
+        <p id="confirmBody">This can't be undone.</p>
+        <div class="modal-actions">
+          <button class="btn btn-ghost" data-close>Cancel</button>
+          <button class="btn btn-danger" id="confirmOk">Delete</button>
+        </div>
+      </div>
+    </div>
+
+    <script src="app.js"></script>
+  </body>
+</html>
