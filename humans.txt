@@ -1,0 +1,10 @@
+/* TEAM */
+  Site: Paletteer
+  Contact: hello [at] paletteer.app
+  Location: The Internet
+
+/* SITE */
+  Last update: 2026-04-21
+  Standards: HTML5, CSS3, ES2020
+  Components: Zero dependencies, plain HTML/CSS/JS
+  Software: Any modern text editor

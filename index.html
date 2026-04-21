@@ -2,14 +2,200 @@
 <html lang="en">
   <head>
     <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Paletteer — Color Palette & Gradient Studio</title>
-    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ccircle cx='30' cy='50' r='22' fill='%23f472b6'/%3E%3Ccircle cx='55' cy='35' r='22' fill='%236366f1'/%3E%3Ccircle cx='70' cy='62' r='22' fill='%2310b981'/%3E%3C/svg%3E" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+
+    <!-- Primary -->
+    <title>Paletteer — Free Color Palette &amp; CSS Gradient Generator for Designers</title>
+    <meta name="description" content="Paletteer is a free color palette and CSS gradient generator for designers and developers. Build palettes, preview live gradients, check WCAG contrast, and export to CSS, SCSS, Tailwind, JSON, or SVG — no sign-up required." />
+    <meta name="keywords" content="color palette generator, css gradient generator, tailwind colors, scss variables, wcag contrast checker, palette maker, color scheme tool, hex to rgb, hsl converter, free design tools, frontend developer tools, gradient maker, color picker" />
+    <meta name="author" content="Paletteer" />
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1" />
+    <meta name="googlebot" content="index, follow" />
+    <meta name="theme-color" content="#0b0d12" media="(prefers-color-scheme: dark)" />
+    <meta name="theme-color" content="#0b0d12" />
+    <meta name="color-scheme" content="dark" />
+    <meta name="application-name" content="Paletteer" />
+    <meta name="apple-mobile-web-app-title" content="Paletteer" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <meta name="format-detection" content="telephone=no" />
+    <meta name="referrer" content="strict-origin-when-cross-origin" />
+
+    <link rel="canonical" href="https://paletteer.app/" />
+
+    <!-- Icons -->
+    <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+    <link rel="alternate icon" href="favicon.svg" />
+    <link rel="apple-touch-icon" href="apple-touch-icon.svg" />
+    <link rel="mask-icon" href="favicon.svg" color="#7c83ff" />
+    <link rel="manifest" href="site.webmanifest" />
+
+    <!-- Open Graph -->
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Paletteer" />
+    <meta property="og:title" content="Paletteer — Color Palette &amp; Gradient Studio" />
+    <meta property="og:description" content="Build, save, and export beautiful color palettes and CSS gradients. Free, offline-capable, and no sign-up." />
+    <meta property="og:url" content="https://paletteer.app/" />
+    <meta property="og:image" content="https://paletteer.app/og-image.svg" />
+    <meta property="og:image:secure_url" content="https://paletteer.app/og-image.svg" />
+    <meta property="og:image:type" content="image/svg+xml" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="Paletteer — color palette and gradient studio preview" />
+    <meta property="og:locale" content="en_US" />
+
+    <!-- Twitter -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Paletteer — Color Palette &amp; Gradient Studio" />
+    <meta name="twitter:description" content="Build, save, and export beautiful color palettes and CSS gradients. Free and no sign-up required." />
+    <meta name="twitter:image" content="https://paletteer.app/og-image.svg" />
+    <meta name="twitter:image:alt" content="Paletteer — color palette and gradient studio preview" />
+
+    <!-- Performance -->
+    <link rel="preload" href="styles.css" as="style" />
+    <link rel="preload" href="app.js" as="script" />
     <link rel="stylesheet" href="styles.css" />
+
+    <!-- Structured data -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "WebApplication",
+          "@id": "https://paletteer.app/#webapp",
+          "name": "Paletteer",
+          "alternateName": "Paletteer Color Palette & Gradient Studio",
+          "url": "https://paletteer.app/",
+          "description": "A free online tool for building color palettes and CSS gradients. Export to CSS, SCSS, Tailwind, JSON, or SVG, and check WCAG contrast ratios.",
+          "applicationCategory": "DesignApplication",
+          "applicationSubCategory": "Color Palette Generator",
+          "operatingSystem": "Any",
+          "browserRequirements": "Requires JavaScript. Requires a modern browser.",
+          "isAccessibleForFree": true,
+          "offers": {
+            "@type": "Offer",
+            "price": "0",
+            "priceCurrency": "USD"
+          },
+          "featureList": [
+            "Color palette generator (2–10 colors)",
+            "Live CSS gradient preview (linear, radial, conic)",
+            "Export palettes to CSS, SCSS, Tailwind, JSON, SVG",
+            "WCAG contrast ratio checker",
+            "Drag-and-drop color reordering",
+            "Harmonious palette randomizer",
+            "Local library with search, import, and export",
+            "Works offline, no sign-up required"
+          ],
+          "screenshot": "https://paletteer.app/og-image.svg",
+          "publisher": { "@id": "https://paletteer.app/#org" }
+        },
+        {
+          "@type": "Organization",
+          "@id": "https://paletteer.app/#org",
+          "name": "Paletteer",
+          "url": "https://paletteer.app/",
+          "logo": {
+            "@type": "ImageObject",
+            "url": "https://paletteer.app/logo.svg",
+            "width": 64,
+            "height": 64
+          }
+        },
+        {
+          "@type": "WebSite",
+          "@id": "https://paletteer.app/#website",
+          "url": "https://paletteer.app/",
+          "name": "Paletteer",
+          "description": "Free color palette and CSS gradient generator.",
+          "publisher": { "@id": "https://paletteer.app/#org" },
+          "inLanguage": "en-US"
+        },
+        {
+          "@type": "FAQPage",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "Is Paletteer free to use?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes. Paletteer is completely free. There are no subscriptions, no account sign-ups, and no hidden limits on how many palettes you can save."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Where are my palettes saved?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "All palettes are stored locally in your browser using localStorage. Your data never leaves your device. You can export your entire library to a JSON file at any time for backup."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "What formats can I export palettes to?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Paletteer exports to CSS custom properties, SCSS variables, a Tailwind CSS config snippet, JSON with hex/RGB/HSL values, and SVG swatches."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Can I use the generated colors and gradients commercially?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes. Colors and gradients you create using Paletteer belong to you. You can use them in personal, educational, or commercial projects without attribution."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Does Paletteer check color accessibility?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes. Paletteer calculates WCAG 2.1 contrast ratios for every color in your palette against black and white, and labels each pair as passing or failing the AA and AA-large thresholds."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Does Paletteer work offline?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes. Once the page has loaded, Paletteer runs entirely in your browser with no network calls. You can save palettes offline and they will still be there when you reconnect."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "What gradient types does Paletteer support?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Paletteer generates linear, radial, and conic CSS gradients from your palette colors, with a live preview and adjustable angle."
+              }
+            }
+          ]
+        },
+        {
+          "@type": "HowTo",
+          "name": "How to build a color palette with Paletteer",
+          "description": "A quick guide to building, saving, and exporting a color palette with Paletteer.",
+          "step": [
+            { "@type": "HowToStep", "position": 1, "name": "Pick your colors", "text": "Click any swatch to open the color picker, or type a hex value directly into the swatch field." },
+            { "@type": "HowToStep", "position": 2, "name": "Arrange the palette", "text": "Drag swatches to reorder them, add more colors up to ten, or randomize for a harmonious scheme." },
+            { "@type": "HowToStep", "position": 3, "name": "Preview the gradient", "text": "Toggle between linear, radial, and conic gradients and adjust the angle until it looks right." },
+            { "@type": "HowToStep", "position": 4, "name": "Check accessibility", "text": "Review the WCAG contrast ratios and AA badges shown for every color." },
+            { "@type": "HowToStep", "position": 5, "name": "Export", "text": "Pick an export format — CSS, SCSS, Tailwind, JSON, or SVG — and copy the code with one click." },
+            { "@type": "HowToStep", "position": 6, "name": "Save", "text": "Name the palette and hit Save. It will appear in your local library and persist in your browser." }
+          ]
+        }
+      ]
+    }
+    </script>
   </head>
   <body>
+    <a class="skip-link" href="#main-region">Skip to the palette studio</a>
+
     <div class="app" id="app">
-      <aside class="sidebar">
+      <aside class="sidebar" aria-label="Palette library">
         <div class="brand">
           <div class="brand-mark" aria-hidden="true">
             <span></span><span></span><span></span>
@@ -21,18 +207,18 @@
         </div>
 
         <button class="btn btn-primary btn-block" id="newPaletteBtn">
-          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
           New palette
         </button>
 
         <div class="library">
           <div class="library-head">
             <h2>Library</h2>
-            <span class="count" id="libraryCount">0</span>
+            <span class="count" id="libraryCount" aria-label="Palette count">0</span>
           </div>
           <div class="library-search">
-            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
-            <input type="search" id="librarySearch" placeholder="Search palettes…" autocomplete="off" />
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+            <input type="search" id="librarySearch" placeholder="Search palettes…" autocomplete="off" aria-label="Search palettes" />
           </div>
           <ul class="library-list" id="libraryList"></ul>
           <div class="library-empty" id="libraryEmpty">
@@ -42,52 +228,53 @@
 
         <div class="sidebar-footer">
           <button class="btn btn-ghost btn-sm" id="importBtn" title="Import palettes from JSON">
-            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="17 8 12 3 7 8"/><line x1="12" y1="3" x2="12" y2="15"/></svg>
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="17 8 12 3 7 8"/><line x1="12" y1="3" x2="12" y2="15"/></svg>
             Import
           </button>
           <button class="btn btn-ghost btn-sm" id="exportAllBtn" title="Export all palettes as JSON">
-            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
             Export all
           </button>
           <input type="file" id="importInput" accept="application/json" hidden />
         </div>
       </aside>
 
-      <main class="main">
+      <main class="main" id="main-region">
         <header class="topbar">
           <div class="palette-name-wrap">
+            <label class="sr-only" for="paletteName">Palette name</label>
             <input type="text" id="paletteName" class="palette-name" placeholder="Untitled palette" maxlength="60" />
             <span class="palette-meta" id="paletteMeta">unsaved</span>
           </div>
           <div class="topbar-actions">
             <button class="btn btn-ghost" id="duplicateBtn" title="Duplicate palette">
-              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
               Duplicate
             </button>
             <button class="btn btn-ghost btn-danger" id="deleteBtn" title="Delete palette">
-              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="3 6 5 6 21 6"/><path d="M19 6l-1 14a2 2 0 0 1-2 2H8a2 2 0 0 1-2-2L5 6"/><path d="M10 11v6"/><path d="M14 11v6"/><path d="M9 6V4a2 2 0 0 1 2-2h2a2 2 0 0 1 2 2v2"/></svg>
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="3 6 5 6 21 6"/><path d="M19 6l-1 14a2 2 0 0 1-2 2H8a2 2 0 0 1-2-2L5 6"/><path d="M10 11v6"/><path d="M14 11v6"/><path d="M9 6V4a2 2 0 0 1 2-2h2a2 2 0 0 1 2 2v2"/></svg>
               Delete
             </button>
             <button class="btn btn-primary" id="saveBtn">
-              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11l5 5v11a2 2 0 0 1-2 2z"/><polyline points="17 21 17 13 7 13 7 21"/><polyline points="7 3 7 8 15 8"/></svg>
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11l5 5v11a2 2 0 0 1-2 2z"/><polyline points="17 21 17 13 7 13 7 21"/><polyline points="7 3 7 8 15 8"/></svg>
               Save
             </button>
           </div>
         </header>
 
-        <section class="canvas">
+        <section class="canvas" aria-labelledby="colors-heading">
           <div class="section-head">
             <div>
-              <h2>Colors</h2>
+              <h2 id="colors-heading">Colors</h2>
               <p class="section-sub">Click a swatch to pick a color. Drag to reorder.</p>
             </div>
             <div class="section-actions">
               <button class="btn btn-ghost btn-sm" id="randomizeBtn" title="Generate a harmonious random palette">
-                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 3 21 3 21 8"/><line x1="4" y1="20" x2="21" y2="3"/><polyline points="21 16 21 21 16 21"/><line x1="15" y1="15" x2="21" y2="21"/><line x1="4" y1="4" x2="9" y2="9"/></svg>
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="16 3 21 3 21 8"/><line x1="4" y1="20" x2="21" y2="3"/><polyline points="21 16 21 21 16 21"/><line x1="15" y1="15" x2="21" y2="21"/><line x1="4" y1="4" x2="9" y2="9"/></svg>
                 Randomize
               </button>
               <button class="btn btn-ghost btn-sm" id="addColorBtn">
-                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
                 Add color
               </button>
             </div>
@@ -95,16 +282,16 @@
           <div class="swatches" id="swatches"></div>
         </section>
 
-        <section class="canvas">
+        <section class="canvas" aria-labelledby="gradient-heading">
           <div class="section-head">
             <div>
-              <h2>Gradient</h2>
+              <h2 id="gradient-heading">Gradient</h2>
               <p class="section-sub">Live gradient built from your palette.</p>
             </div>
             <div class="section-actions gradient-controls">
               <label class="field-inline">
                 <span>Type</span>
-                <select id="gradientType">
+                <select id="gradientType" aria-label="Gradient type">
                   <option value="linear">Linear</option>
                   <option value="radial">Radial</option>
                   <option value="conic">Conic</option>
@@ -112,59 +299,148 @@
               </label>
               <label class="field-inline" id="angleField">
                 <span>Angle</span>
-                <input type="range" id="gradientAngle" min="0" max="360" value="135" />
+                <input type="range" id="gradientAngle" min="0" max="360" value="135" aria-label="Gradient angle" />
                 <span class="num" id="angleValue">135°</span>
               </label>
             </div>
           </div>
-          <div class="gradient-preview" id="gradientPreview"></div>
+          <div class="gradient-preview" id="gradientPreview" role="img" aria-label="Gradient preview"></div>
           <div class="gradient-actions">
             <button class="btn btn-ghost btn-sm copy-btn" data-copy="gradient-css">
-              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
               Copy CSS
             </button>
           </div>
         </section>
 
-        <section class="canvas">
+        <section class="canvas" aria-labelledby="export-heading">
           <div class="section-head">
             <div>
-              <h2>Export</h2>
+              <h2 id="export-heading">Export</h2>
               <p class="section-sub">Grab your palette in the format you need.</p>
             </div>
-            <div class="tabs" role="tablist" id="exportTabs">
-              <button class="tab active" data-format="css" role="tab">CSS</button>
-              <button class="tab" data-format="scss" role="tab">SCSS</button>
-              <button class="tab" data-format="tailwind" role="tab">Tailwind</button>
-              <button class="tab" data-format="json" role="tab">JSON</button>
-              <button class="tab" data-format="svg" role="tab">SVG</button>
+            <div class="tabs" role="tablist" id="exportTabs" aria-label="Export format">
+              <button class="tab active" data-format="css" role="tab" aria-selected="true">CSS</button>
+              <button class="tab" data-format="scss" role="tab" aria-selected="false">SCSS</button>
+              <button class="tab" data-format="tailwind" role="tab" aria-selected="false">Tailwind</button>
+              <button class="tab" data-format="json" role="tab" aria-selected="false">JSON</button>
+              <button class="tab" data-format="svg" role="tab" aria-selected="false">SVG</button>
             </div>
           </div>
           <div class="code-wrap">
             <pre class="code" id="exportCode"></pre>
             <button class="btn btn-primary btn-sm code-copy copy-btn" data-copy="export">
-              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
               Copy
             </button>
           </div>
         </section>
 
-        <section class="canvas">
+        <section class="canvas" aria-labelledby="a11y-heading">
           <div class="section-head">
             <div>
-              <h2>Accessibility</h2>
+              <h2 id="a11y-heading">Accessibility</h2>
               <p class="section-sub">WCAG contrast ratios for every color paired with black and white.</p>
             </div>
           </div>
           <div class="a11y-grid" id="a11yGrid"></div>
         </section>
 
-        <footer class="foot">
+        <div class="foot">
           <span>Everything is stored locally in your browser.</span>
           <span class="kbd-hint"><kbd>⌘/Ctrl</kbd> + <kbd>S</kbd> to save · <kbd>N</kbd> for new · <kbd>R</kbd> to randomize</span>
-        </footer>
+        </div>
+
+        <!-- SEO / below-fold content -->
+        <section class="seo-section" id="features" aria-labelledby="features-heading">
+          <h2 id="features-heading">Everything you need from a color palette generator</h2>
+          <p class="seo-lead">Paletteer is a free, open, and privacy-first color palette &amp; CSS gradient generator built for designers and frontend developers. No sign-up, no tracking, no subscription — just the tools you actually use.</p>
+          <ul class="feature-grid">
+            <li><strong>Full-fidelity color picker.</strong> Edit in hex, RGB, or HSL. Copy any format with one click.</li>
+            <li><strong>Live gradient preview.</strong> Linear, radial, and conic gradients generated from your palette, with angle control.</li>
+            <li><strong>Export anywhere.</strong> CSS custom properties, SCSS variables, Tailwind config, JSON, and SVG swatches.</li>
+            <li><strong>WCAG contrast checker.</strong> Every color is scored against black and white with AA and AA-large badges.</li>
+            <li><strong>Harmonious randomizer.</strong> Generate cohesive palettes with a keystroke — no more guessing.</li>
+            <li><strong>Local library.</strong> Save, search, and duplicate palettes; import and export the whole library as JSON.</li>
+            <li><strong>Offline capable.</strong> Runs as a progressive web app; your palettes stay with you.</li>
+            <li><strong>Keyboard-first.</strong> <kbd>⌘/Ctrl</kbd>+<kbd>S</kbd> to save, <kbd>N</kbd> for new, <kbd>R</kbd> to randomize.</li>
+          </ul>
+        </section>
+
+        <section class="seo-section" id="how" aria-labelledby="how-heading">
+          <h2 id="how-heading">How to build a color palette in Paletteer</h2>
+          <ol class="how-list">
+            <li><strong>Pick your colors.</strong> Click any swatch to open the color picker, or paste a hex code into the swatch field.</li>
+            <li><strong>Arrange the palette.</strong> Drag swatches to reorder, add up to ten colors, or hit <kbd>R</kbd> for a harmonious randomization.</li>
+            <li><strong>Preview the gradient.</strong> Toggle between linear, radial, and conic — tweak the angle until it looks right.</li>
+            <li><strong>Check accessibility.</strong> Scan the contrast grid for WCAG AA compliance before shipping colors into production.</li>
+            <li><strong>Export.</strong> Choose CSS, SCSS, Tailwind, JSON, or SVG — one click to copy.</li>
+            <li><strong>Save.</strong> Name the palette and hit <kbd>⌘/Ctrl</kbd>+<kbd>S</kbd>. It's instantly available in your local library next time you open the app.</li>
+          </ol>
+        </section>
+
+        <section class="seo-section" id="faq" aria-labelledby="faq-heading">
+          <h2 id="faq-heading">Frequently asked questions</h2>
+          <div class="faq">
+            <details>
+              <summary>Is Paletteer free to use?</summary>
+              <p>Yes. Paletteer is completely free. There are no subscriptions, no account sign-ups, and no hidden limits on how many palettes you can save.</p>
+            </details>
+            <details>
+              <summary>Where are my palettes saved?</summary>
+              <p>All palettes are saved to your browser's <code>localStorage</code>. The data stays on your device — we can't see it, and it never touches our servers. Use the <em>Export all</em> button in the sidebar to back your library up as a JSON file.</p>
+            </details>
+            <details>
+              <summary>What formats can I export palettes to?</summary>
+              <p>CSS custom properties (variables), SCSS variables, a Tailwind CSS config snippet, JSON with hex/RGB/HSL values, and SVG swatches. Switch formats with the tabs in the Export panel.</p>
+            </details>
+            <details>
+              <summary>Can I use the generated colors and gradients commercially?</summary>
+              <p>Yes. Colors and gradients you create with Paletteer belong to you. They can be used in personal, educational, and commercial projects with no attribution required. See the <a href="terms.html">Terms of Service</a> for details.</p>
+            </details>
+            <details>
+              <summary>Does Paletteer check color accessibility?</summary>
+              <p>Yes. The accessibility panel calculates WCAG 2.1 contrast ratios for every color against black and white, and labels each pair as passing or failing AA and AA-large thresholds.</p>
+            </details>
+            <details>
+              <summary>Does Paletteer work offline?</summary>
+              <p>Yes. Once the page has loaded, Paletteer runs entirely in your browser with no network calls. You can save palettes offline and they'll be there when you reconnect.</p>
+            </details>
+            <details>
+              <summary>What gradient types does Paletteer support?</summary>
+              <p>Linear, radial, and conic CSS gradients, with adjustable angles. The gradient stops are drawn straight from your palette colors in order.</p>
+            </details>
+            <details>
+              <summary>How does Paletteer compare to other palette tools?</summary>
+              <p>Most palette tools either require an account, embed tracking, or lock export formats behind a paywall. Paletteer is free, stores your data locally, doesn't track you, and exports to every format frontend developers actually use.</p>
+            </details>
+          </div>
+        </section>
+
+        <section class="seo-section" id="about" aria-labelledby="about-heading">
+          <h2 id="about-heading">About Paletteer</h2>
+          <p>Paletteer was built for the moment every frontend developer and designer knows: you have a color in mind, you need the whole scheme, and you need it exported to the tool you're actually using. Most palette generators stop at showing you swatches. Paletteer takes you the whole distance — from color picking, to gradient experimentation, to accessibility checking, to copy-paste ready code.</p>
+          <p>Everything is client-side. Everything is private. Everything is free.</p>
+        </section>
       </main>
     </div>
+
+    <footer class="site-footer">
+      <div class="site-footer-inner">
+        <div class="site-footer-brand">
+          <img src="logo.svg" alt="" width="24" height="24" />
+          <span>Paletteer</span>
+        </div>
+        <nav class="site-footer-nav" aria-label="Site">
+          <a href="index.html">Home</a>
+          <a href="#features">Features</a>
+          <a href="#faq">FAQ</a>
+          <a href="privacy.html">Privacy</a>
+          <a href="terms.html">Terms</a>
+        </nav>
+        <p class="site-footer-copy">&copy; <span id="footerYear">2026</span> Paletteer. Built for people who love color.</p>
+      </div>
+    </footer>
 
     <div class="toast-stack" id="toastStack" aria-live="polite" aria-atomic="true"></div>
 
@@ -180,6 +456,14 @@
       </div>
     </div>
 
-    <script src="app.js"></script>
+    <noscript>
+      <div class="noscript">
+        <h2>JavaScript is required</h2>
+        <p>Paletteer is a client-side app. Please enable JavaScript to build and export palettes.</p>
+      </div>
+    </noscript>
+
+    <script>document.getElementById("footerYear").textContent = new Date().getFullYear();</script>
+    <script src="app.js" defer></script>
   </body>
 </html>

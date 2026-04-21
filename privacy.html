@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#0b0d12" />
+    <meta name="robots" content="index, follow" />
+    <title>Privacy Policy — Paletteer</title>
+    <meta name="description" content="Paletteer stores all your palettes locally in your browser. We don't collect, sell, or share personal data. Read our full privacy policy." />
+    <link rel="canonical" href="https://paletteer.app/privacy.html" />
+    <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+    <link rel="apple-touch-icon" href="apple-touch-icon.svg" />
+    <link rel="manifest" href="site.webmanifest" />
+    <link rel="stylesheet" href="styles.css" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Privacy Policy — Paletteer" />
+    <meta property="og:description" content="Paletteer stores all your palettes locally in your browser. We don't collect, sell, or share personal data." />
+    <meta property="og:url" content="https://paletteer.app/privacy.html" />
+    <meta property="og:image" content="https://paletteer.app/og-image.svg" />
+  </head>
+  <body class="legal-body">
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header class="legal-header">
+      <a class="legal-brand" href="index.html" aria-label="Paletteer home">
+        <img src="logo.svg" alt="" width="28" height="28" />
+        <span>Paletteer</span>
+      </a>
+      <nav class="legal-nav" aria-label="Legal">
+        <a href="index.html">App</a>
+        <a href="privacy.html" aria-current="page">Privacy</a>
+        <a href="terms.html">Terms</a>
+      </nav>
+    </header>
+    <main id="main" class="legal-main">
+      <article class="legal-article">
+        <h1>Privacy Policy</h1>
+        <p class="legal-meta">Last updated: April 21, 2026</p>
+
+        <p>Paletteer ("we," "our," or "the app") is a client-side web tool for creating, saving, and exporting color palettes and CSS gradients. We have built Paletteer with privacy as the default. This policy explains what data is (and isn't) involved when you use the app.</p>
+
+        <h2>1. The short version</h2>
+        <ul>
+          <li>We do <strong>not</strong> collect personal information.</li>
+          <li>We do <strong>not</strong> use cookies for tracking.</li>
+          <li>We do <strong>not</strong> use analytics, advertising, or third-party trackers.</li>
+          <li>Everything you create is stored locally in your own browser via <code>localStorage</code>. It never leaves your device.</li>
+        </ul>
+
+        <h2>2. Information we process</h2>
+        <h3>2.1 Palette data (stored locally)</h3>
+        <p>When you create or save a palette, the data — including palette names, color values, gradient settings, and timestamps — is written to your browser's <code>localStorage</code> under the key <code>paletteer:v1</code>. This data stays on your device. We cannot read, access, or retrieve it. Clearing your browser storage will delete it permanently.</p>
+
+        <h3>2.2 Server logs</h3>
+        <p>Our hosting provider may record standard technical information when your browser requests the page (such as IP address, user agent string, request time, and HTTP status code) for security and diagnostic purposes. These logs are not linked to personal identity by us and are retained only as long as necessary for operational integrity.</p>
+
+        <h2>3. Cookies</h2>
+        <p>Paletteer does not set any cookies. We use <code>localStorage</code> for saving palettes, which is a separate browser mechanism that does not transmit data to servers. You can delete this storage at any time through your browser's settings.</p>
+
+        <h2>4. Third-party services</h2>
+        <p>Paletteer loads no third-party scripts, fonts, frames, or analytics by default. All CSS, JavaScript, and images are served from the same origin as the app.</p>
+
+        <h2>5. Children's privacy</h2>
+        <p>Paletteer is suitable for all ages. Because we do not collect any personal data, the app is compliant with children's privacy requirements such as COPPA and equivalent regional laws.</p>
+
+        <h2>6. Your rights</h2>
+        <p>Under privacy regulations such as the GDPR (EU) and CCPA (California), you have rights to access, correct, export, or delete personal data held about you. Because Paletteer does not collect or retain personal data, there is nothing for us to access on your behalf. Data you create in the app belongs to you and can be exported or deleted directly from the library sidebar.</p>
+
+        <h2>7. Data export and deletion</h2>
+        <p>You can export all your palettes to a JSON file at any time from the "Export all" button in the sidebar. To delete your data, either delete individual palettes from the library or clear your browser's site storage for <code>paletteer.app</code>.</p>
+
+        <h2>8. Security</h2>
+        <p>We serve Paletteer over HTTPS. Because no user data is transmitted to our servers, there is no user data at risk in the event of a server compromise. To report a security concern, see <a href=".well-known/security.txt">/.well-known/security.txt</a>.</p>
+
+        <h2>9. Changes to this policy</h2>
+        <p>If this policy changes materially, we will update the "Last updated" date above and, where appropriate, notify users via a visible notice in the app. Continued use of Paletteer after such updates indicates acceptance of the revised policy.</p>
+
+        <h2>10. Contact</h2>
+        <p>Questions about this policy can be directed to <a href="mailto:privacy@paletteer.app">privacy@paletteer.app</a>.</p>
+      </article>
+    </main>
+    <footer class="legal-footer">
+      <p>&copy; <span id="year">2026</span> Paletteer. Made for people who love color.</p>
+      <nav aria-label="Footer">
+        <a href="index.html">Home</a>
+        <a href="privacy.html">Privacy</a>
+        <a href="terms.html">Terms</a>
+      </nav>
+    </footer>
+    <script>document.getElementById("year").textContent = new Date().getFullYear();</script>
+  </body>
+</html>

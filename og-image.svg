@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0b0d12"/>
+      <stop offset="100%" stop-color="#181c26"/>
+    </linearGradient>
+    <linearGradient id="sample" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#1e1b4b"/>
+      <stop offset="25%" stop-color="#7c3aed"/>
+      <stop offset="50%" stop-color="#ec4899"/>
+      <stop offset="75%" stop-color="#f59e0b"/>
+      <stop offset="100%" stop-color="#fef3c7"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#bg)"/>
+
+  <!-- grid texture -->
+  <g opacity="0.05" stroke="#ffffff" stroke-width="1">
+    <path d="M0 160 L1200 160 M0 320 L1200 320 M0 480 L1200 480"/>
+    <path d="M240 0 L240 630 M480 0 L480 630 M720 0 L720 630 M960 0 L960 630"/>
+  </g>
+
+  <!-- logo mark -->
+  <g transform="translate(80, 120)">
+    <circle cx="46" cy="66" r="30" fill="#f472b6"/>
+    <circle cx="76" cy="46" r="30" fill="#6366f1" opacity="0.92"/>
+    <circle cx="84" cy="84" r="30" fill="#10b981" opacity="0.9"/>
+  </g>
+
+  <!-- brand -->
+  <text x="230" y="190" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="52" font-weight="700" fill="#e6e8ef" letter-spacing="-1.5">Paletteer</text>
+  <text x="230" y="232" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="22" font-weight="500" fill="#a0a6b8" letter-spacing="0.4">Color palette &amp; gradient studio</text>
+
+  <!-- headline -->
+  <text x="80" y="360" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="64" font-weight="700" fill="#ffffff" letter-spacing="-2">Build, save and export</text>
+  <text x="80" y="432" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="64" font-weight="700" fill="#ffffff" letter-spacing="-2">beautiful color palettes.</text>
+
+  <!-- sample palette swatches -->
+  <g transform="translate(80, 490)">
+    <rect x="0"   y="0" width="128" height="72" rx="10" fill="#1e1b4b"/>
+    <rect x="140" y="0" width="128" height="72" rx="10" fill="#7c3aed"/>
+    <rect x="280" y="0" width="128" height="72" rx="10" fill="#ec4899"/>
+    <rect x="420" y="0" width="128" height="72" rx="10" fill="#f59e0b"/>
+    <rect x="560" y="0" width="128" height="72" rx="10" fill="#fef3c7"/>
+  </g>
+
+  <!-- gradient stripe -->
+  <rect x="800" y="490" width="320" height="72" rx="10" fill="url(#sample)"/>
+
+  <!-- footer tag -->
+  <text x="1120" y="590" text-anchor="end" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="18" fill="#6b7186" letter-spacing="0.5">paletteer.app</text>
+</svg>

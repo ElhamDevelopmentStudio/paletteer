@@ -1,0 +1,4 @@
+Contact: mailto:security@paletteer.app
+Expires: 2027-04-21T00:00:00.000Z
+Preferred-Languages: en
+Canonical: https://paletteer.app/.well-known/security.txt
